@@ -24,6 +24,8 @@ Founder and CEO of Shopify. Lütke is an engineer-founder whose operating philos
 
 ## Appearances
 
+- [Calm Progress](../podcasts/knowledge-project-tobi-lutke-calm-progress.md) — The Knowledge Project, Episode #152 (2022)
+
 - [AI Agents, Better Decisions, and the Future of Work](../podcasts/knowledge-project-tobi-lutke-ai-agents-judgment.md)
 
 ## Relevance

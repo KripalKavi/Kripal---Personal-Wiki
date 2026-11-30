@@ -3,8 +3,8 @@ title: "Truth Over Feelings"
 type: concept
 date_added: 2026-09-19
 tags: [leadership, org-design, decision-making, frameworks, microsoft-relevant]
-sources: ["https://fs.blog/knowledge-project-podcast/kaz-nejatian/", "https://podscripts.co/podcasts/the-knowledge-project-with-shane-parrish/truth-over-feelings-inside-opendoors-massive-turnaround"]
-related: ["../podcasts/knowledge-project-kaz-nejatian-truth-over-feelings.md", "../entities/kaz-nejatian.md", "../concepts/choosing-among-good-options.md", "../concepts/cultivating-agency.md"]
+sources: ["https://fs.blog/knowledge-project-podcast/kaz-nejatian/", "https://podscripts.co/podcasts/the-knowledge-project-with-shane-parrish/truth-over-feelings-inside-opendoors-massive-turnaround", "https://www.lennysnewsletter.com/p/a-guide-to-difficult-conversations"]
+related: ["../podcasts/knowledge-project-kaz-nejatian-truth-over-feelings.md", "../entities/kaz-nejatian.md", "../concepts/choosing-among-good-options.md", "../concepts/cultivating-agency.md", "../concepts/nonviolent-communication.md"]
 ---
 
 # Truth Over Feelings
@@ -32,6 +32,11 @@ For Microsoft product organizations:
 3. Limit executive distance from reality with recurring customer calls, direct product usage, and raw telemetry reviews.
 4. Treat “alignment” as suspect when it arrives before real alternatives and objections have been surfaced.
 
+## Connections
+
+Nejatian’s rule helps a leader decide **when to speak**: as soon as a fact puts the plan in doubt. Rachel Lockett’s [“stay on your side of the net”](../concepts/nonviolent-communication.md) helps with **what to say**: describe what you observed, own your reaction, name what you need, and make a request the other person can act on. For example, a PM could open a launch review with: “Two pilot customers needed help to finish setup. I’m worried because we’re counting on self-service. Could we watch those sessions together before we widen the rollout?” The engineering lead can challenge that reading of the evidence without having to defend their team’s motives.
+
 ## Sources
 
 - [Kaz Nejatian: Truth Over Feelings and Rebuilding Opendoor](../podcasts/knowledge-project-kaz-nejatian-truth-over-feelings.md)
+- [Rachel Lockett: A Guide to Difficult Conversations](../podcasts/lenny-rachel-lockett-difficult-conversations.md)

@@ -19,6 +19,8 @@ Creator of **Lenny's Newsletter** and **Lenny's Podcast** — the most widely-re
 
 ## Appearances (as host)
 
+- [First Principles: What It Takes to Be a Great PM in the AI Era — Sherif Mansour](../podcasts/lenny-sherif-mansour-pm-ai-era.md)
+
 - [The Future of PM: Builders, Information Movers, and the AI Renaissance](../podcasts/lenny-nikhyl-singhal-pm-career-ai.md)
 - [Anthropic's $1B→$19B Growth](../podcasts/lenny-anthropic-growth-amol-avasare.md)
 - [How to Be a Great PM for AI Native Products](../podcasts/lenny-cat-wu-ai-native-pm.md)

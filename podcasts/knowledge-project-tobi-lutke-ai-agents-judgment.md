@@ -23,8 +23,8 @@ related:
 - **Guest:** [Tobi Lütke](../entities/tobi-lutke.md), founder and CEO of Shopify
 - **Host:** Shane Parrish
 - **Published:** 2026-09-15
-- **Episode:** [Farnam Street](https://fs.blog/knowledge-project-podcast/tobi-lutke-3/)
-- **Transcript used:** [Podscripts timestamped transcript](https://podscripts.co/podcasts/the-knowledge-project-with-shane-parrish/tobi-lutke-ai-agents-better-decisions-and-the-future-of-work), matched to the official episode title and guest
+- **Episode:** [Farnam Street](https://fs.blog/knowledge-project-podcast/tobi-lutke-3/) · [Spotify](https://open.spotify.com/episode/2NQjkLQlhN6gTKZXJlentX)
+- **Transcript sources:** [Podscripts timestamped transcript](https://podscripts.co/podcasts/the-knowledge-project-with-shane-parrish/tobi-lutke-ai-agents-better-decisions-and-the-future-of-work); additionally checked against the matching [Pod Text transcript](https://pod-text.com/) retrieved with the Spotify episode link. Pod Text exposes this transcript as a dynamic result, not a stable episode-specific page. Title, guest, and duration matched the official episode metadata.
 
 ## Summary
 
@@ -72,8 +72,22 @@ The counterintuitive thesis is that the hard decision is rarely finding a good o
 ### Affirmations as behavioral editing
 
 - Lütke treats himself as an ongoing project and uses affirmations to lay down new mental grooves, much like repetition turns a deliberate behavior into a habit.
-- His concrete method is simple: write the desired statement by hand repeatedly for a short period, phrased as if the goal is already true. To become comfortable speaking publicly, he wrote variations of “I love public speaking about things that are interesting to me” for about five minutes a day for a week.
-- He applies the same principle to children and teams: replace fixed identity statements with a temporary state. When his kids say “I’m not good at this” or “I can’t do this,” everyone adds **“yet.”**
+- His concrete method is simple: write the desired statement by hand repeatedly for a short period, phrased as if the goal is already true. To become comfortable speaking publicly, he wrote variations of “I love public speaking about things that are interesting to me” for about five minutes a day for a week; he says the practice helped change his experience from dread to gaining energy from talks.
+- He applies the same principle to children and teams: replace fixed identity statements with a temporary state. When his kids say “I’m not good at this” or “I can’t do this,” everyone adds **“yet.”** The aim is to treat capability as learnable, not to deny present difficulty.
+- He also describes “everything is interesting” as an affirmation: repeat an unobvious but useful belief to make it easier to notice and act on. Treat this as his personal practice, not as a claim that repetition alone guarantees behavior change.
+
+### Books as cheat codes: prioritize durable ideas
+
+Lütke says he has moved away from recent nonfiction in favor of books that have stood the test of time, because they preserve ideas after the immediate moment has passed. When asked for older books that changed how he thinks, he names or praises:
+
+- **C. Northcote Parkinson, *Parkinson’s Law*** — a short book he often returns to.
+- **Will and Ariel Durant, *The Lessons of History*** — he praises its unusually high density of insight for its length.
+- **James Burnham, *The Managerial Revolution* and *The Machiavellians*** — he calls Burnham’s work fantastic and especially praises *The Machiavellians*.
+- **Marcus Aurelius, *Meditations*** — a long-running personal favorite he keeps in several rooms for casual rereading.
+
+He also speaks positively of Will Durant’s *The Lessons of Philosophy*, Isaac Asimov’s *Foundation* series, and Liu Cixin’s *The Three-Body Problem*. These are additional enthusiasms in the conversation, distinct from the older works he names in response to the “three books” question.
+
+**PM application:** use enduring books as compact models for recurring organizational problems, not as scripts. Parkinson’s Law and Burnham can prompt questions about bureaucracy, incentives, and power; Durant and Aurelius offer historical and ethical perspective. Pair those lenses with current evidence rather than assuming an old framework automatically fits a new context.
 
 ### Taste and judgment become more valuable as generation gets cheap
 

@@ -23,5 +23,7 @@ Shopify provides commerce software and infrastructure for entrepreneurs and merc
 
 ## Appearances
 
+- [Tobi Lütke: Calm Progress](../podcasts/knowledge-project-tobi-lutke-calm-progress.md)
+
 - [Tobi Lütke: AI Agents, Better Decisions, and the Future of Work](../podcasts/knowledge-project-tobi-lutke-ai-agents-judgment.md)
 - [Kaz Nejatian: Truth Over Feelings and Rebuilding Opendoor](../podcasts/knowledge-project-kaz-nejatian-truth-over-feelings.md)

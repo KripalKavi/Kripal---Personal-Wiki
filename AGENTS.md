@@ -92,6 +92,8 @@ For software tools, open-source repos, and apps captured as product artifacts (n
 
 ## Operations
 
+Use this personal wiki's local skills in `.Codex/commands/` for all wiki operations. The `knowledge-base-management` skill is for the Project KB only; never use it for this personal wiki.
+
 See `.Codex/commands/` for the three wiki skills:
 - `/ingest` — Add a new source (URL or file)
 - `/query` — Ask a question against the wiki
