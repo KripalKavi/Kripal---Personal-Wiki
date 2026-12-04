@@ -2,7 +2,7 @@
 
 _Content catalog. Updated on each ingest. Read this first when querying._
 
-Last updated: 2026-11-30 (Tobi Lütke — Calm Progress)
+Last updated: 2026-12-04 (Jocko Willink — detachment under pressure)
 
 ## Personal Notes
 
@@ -16,6 +16,7 @@ Last updated: 2026-11-30 (Tobi Lütke — Calm Progress)
 
 | Page | Guest | Show | Date | Tags |
 |------|-------|------|------|------|
+| [Jocko Willink: Detachment Under Pressure](podcasts/huberman-jocko-willink-detachment-under-pressure.md) | Jocko Willink | Huberman Lab | 2022-12-26 | `leadership` `decision-making` `conflict` `resilience` `performance` `frameworks` `microsoft-relevant` |
 | [Tobi Lütke: Calm Progress](podcasts/knowledge-project-tobi-lutke-calm-progress.md) | Tobi Lütke | The Knowledge Project | 2022-11-15 | `leadership` `decision-making` `resilience` `career` `product-strategy` `org-design` `microsoft-relevant` |
 | [First Principles: What It Takes to Be a Great Product Manager in the AI Era](podcasts/lenny-sherif-mansour-pm-ai-era.md) | Sherif Mansour | Lenny's Podcast | 2026-11-22 | `ai` `product-strategy` `product-management` `leadership` `org-design` `frameworks` `microsoft-relevant` |
 | [How Elon Musk Solves Problems — Jon McNeill](podcasts/knowledge-project-jon-mcneill-how-elon-musk-solves-problems.md) | Jon McNeill | The Knowledge Project | 2026-11-10 | `leadership` `product-strategy` `decision-making` `operations` `speed` `frameworks` `ai` `career` `microsoft-relevant` |
@@ -52,6 +53,7 @@ Last updated: 2026-11-30 (Tobi Lütke — Calm Progress)
 
 | Page | Author | Year | Source Episode | Tags |
 |------|--------|------|----------------|------|
+| [The 42 Most Recommended Books from Lenny's Podcast Guests](books/lenny-podcast-42-most-recommended-books.md) | Lenny Rachitsky (compiled from podcast guests) | 2026 | Lenny's Podcast guests (aggregate) | `product-management` `product-strategy` `leadership` `growth` `decision-making` |
 | [Don't Make Me Think](books/krug-dont-make-me-think.md) | Steve Krug | 2000 | Stewart Butterfield (Lenny's) | `design` `ux` `product-strategy` `frameworks` |
 | [Positioning: The Battle for Your Mind](books/ries-trout-positioning.md) | Al Ries & Jack Trout | 1981 | Stewart Butterfield (Lenny's) | `product-strategy` `positioning` `frameworks` |
 | [Quit](books/duke-quit.md) | Annie Duke | 2022 | Stewart Butterfield (Lenny's) | `leadership` `decision-making` `strategy` |
@@ -92,6 +94,7 @@ Last updated: 2026-11-30 (Tobi Lütke — Calm Progress)
 
 | Page | Role | Tags |
 |------|------|------|
+| [Jocko Willink](entities/jocko-willink.md) | Retired Navy SEAL officer; leadership author, consultant, and podcaster | `leadership` `resilience` `decision-making` `conflict` `performance` `frameworks` |
 | [Jon McNeill](entities/jon-mcneill.md) | Former Tesla President and Lyft COO; CEO of DVx Ventures | `leadership` `operations` `product-strategy` `speed` |
 | [Steven Kotler](entities/steven-kotler.md) | Author and executive director of the Flow Research Collective | `performance` `flow` `neuroscience` `learning` |
 | [John D. Rockefeller](entities/john-d-rockefeller.md) | Founder and principal architect of Standard Oil; industrialist and philanthropist | `leadership` `business-strategy` `capital-allocation` `performance` `philanthropy` `frameworks` |
@@ -147,6 +150,7 @@ Last updated: 2026-11-30 (Tobi Lütke — Calm Progress)
 
 | Page | One-line summary | Tags |
 |------|-----------------|------|
+| [Detach–Observe–Respond](concepts/detach-observe-respond.md) | Restore situational awareness under pressure through physical distance, panoramic vision, slower breathing, open posture, silence, and deliberate response | `leadership` `decision-making` `conflict` `resilience` `performance` `frameworks` `microsoft-relevant` |
 | [Simplify Before You Automate](concepts/simplify-before-automate.md) | Question, delete, simplify, and accelerate a process before automating it | `product-strategy` `operations` `ai` `automation` `frameworks` `microsoft-relevant` |
 | [Speed as Competitive Advantage](concepts/speed-as-competitive-advantage.md) | Speed as shorter loops of observation, decision, action, feedback, and resource reallocation | `product-strategy` `leadership` `operations` `decision-making` `frameworks` `microsoft-relevant` |
 | [Follow Me Home Customer Discovery](concepts/follow-me-home-customer-discovery.md) | Put real users in front of decision-makers, then use forced voting to reveal the few priorities that matter most | `product-strategy` `product-discovery` `customer-experience` `frameworks` `microsoft-relevant` |

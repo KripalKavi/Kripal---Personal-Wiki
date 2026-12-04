@@ -34,6 +34,10 @@ Creator of **Lenny's Newsletter** and **Lenny's Podcast** — the most widely-re
 - [The AI Paradox: More Automation, More Humans, More Work — Dan Shipper](../podcasts/lenny-dan-shipper-ai-paradox.md)
 - [OpenAI Codex Lead on the New Shape of Product Work — Andrew Ambrosino](../podcasts/lenny-andrew-ambrosino-codex-product-work.md)
 
+## Curated Resources
+
+- [The 42 Most Recommended Books from Lenny's Podcast Guests](../books/lenny-podcast-42-most-recommended-books.md) — a tiered reading list compiled from guest recommendations.
+
 ## Relevance
 
 Primary source curator for this wiki. His guest selection and interview framing reflect what the most thoughtful PM practitioners are thinking about — useful both for the specific episode content and as a leading indicator of which topics are becoming mainstream.

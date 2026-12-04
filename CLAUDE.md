@@ -27,7 +27,7 @@ Wiki/
 ```yaml
 ---
 title: "Page Title"
-type: podcast | essay | book | tool | entity-person | entity-company | concept
+type: podcast | essay | book | book-list | tool | entity-person | entity-company | concept
 date_added: YYYY-MM-DD
 tags: [tag1, tag2]
 sources: ["url or citation"]
@@ -44,6 +44,13 @@ related: ["relative/path/to/page.md"]
 6. **PM Relevance**: Explicit connection to product management practice
 7. **Entities**: Links to entity pages mentioned
 8. **Concepts**: Links to concept pages touched
+
+### Book List Page Structure
+For a curated bibliography or recommendation list (not a single book):
+1. **Source and curator**: identify who compiled the list and link the original source.
+2. **Faithful transcription**: preserve source ordering, tiers, or counts; distinguish source claims from our own validation.
+3. **Bibliographic details**: include authors only when confidently identified; do not imply individual summaries or endorsements beyond the source.
+4. **How to use the list**: clarify that a frequency/rank is not a universal quality ranking.
 
 ### Essay/Article Page Structure
 1. **Metadata**: Author, title, year, URL

@@ -4,7 +4,7 @@ type: concept
 date_added: 2026-10-10
 tags: [leadership, performance, resilience, neuroscience, decision-making, frameworks, microsoft-relevant]
 sources: ["../podcasts/huberman-essentials-elissa-epel-stress-resilience.md"]
-related: ["../concepts/influence-vs-concern.md", "../concepts/ant-vs-break-in.md", "../concepts/four-pillars-of-flourishing.md"]
+related: ["../concepts/influence-vs-concern.md", "../concepts/ant-vs-break-in.md", "../concepts/four-pillars-of-flourishing.md", "../concepts/detach-observe-respond.md"]
 ---
 
 # Stress-Response Calibration

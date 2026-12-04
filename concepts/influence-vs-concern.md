@@ -4,7 +4,7 @@ type: concept
 date_added: 2026-08-09
 tags: [leadership, performance, decision-making, frameworks, microsoft-relevant]
 sources: ["https://www.hubermanlab.com/episode/the-mental-frame-and-specific-daily-actions-to-succeed-andy-stumpf"]
-related: ["../podcasts/huberman-andy-stumpf-micro-discipline-high-performance.md", "../entities/andy-stumpf.md", "../concepts/cultivating-agency.md", "../concepts/ant-vs-break-in.md", "../concepts/micro-discipline.md", "../concepts/controlled-intensity.md"]
+related: ["../podcasts/huberman-andy-stumpf-micro-discipline-high-performance.md", "../entities/andy-stumpf.md", "../concepts/cultivating-agency.md", "../concepts/ant-vs-break-in.md", "../concepts/micro-discipline.md", "../concepts/controlled-intensity.md", "../concepts/detach-observe-respond.md"]
 ---
 
 # Influence vs. Concern

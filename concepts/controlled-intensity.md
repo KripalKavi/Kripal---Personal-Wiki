@@ -4,7 +4,7 @@ type: concept
 date_added: 2026-08-20
 tags: [leadership, performance, decision-making, capital-allocation, frameworks, microsoft-relevant]
 sources: ["https://fs.blog/knowledge-project-podcast/outliers-john-d-rockefeller/", "https://podscripts.co/podcasts/the-knowledge-project-with-shane-parrish/john-d-rockefeller-the-principles-behind-the-greatest-fortune-in-history"]
-related: ["../podcasts/knowledge-project-rockefeller-controlled-intensity-success.md", "../entities/john-d-rockefeller.md", "../concepts/micro-discipline.md", "../concepts/influence-vs-concern.md", "../concepts/founder-advantage-stack.md"]
+related: ["../podcasts/knowledge-project-rockefeller-controlled-intensity-success.md", "../entities/john-d-rockefeller.md", "../concepts/micro-discipline.md", "../concepts/influence-vs-concern.md", "../concepts/founder-advantage-stack.md", "../concepts/detach-observe-respond.md"]
 ---
 
 # Controlled Intensity
