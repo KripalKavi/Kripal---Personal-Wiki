@@ -4,7 +4,7 @@ type: concept
 date_added: 2026-04-19
 tags: [leadership, performance, frameworks, org-design, neuroscience]
 sources: ["https://open.spotify.com/episode/0QUypWgbrIhehcCyWQum8I"]
-related: ["../podcasts/huberman-richie-davidson-meditation-flourishing.md", "../entities/richie-davidson.md", "../concepts/blooms-2-sigma.md", "../concepts/grow-coaching-framework.md"]
+related: ["../podcasts/huberman-richie-davidson-meditation-flourishing.md", "../entities/richie-davidson.md", "../concepts/blooms-2-sigma.md", "../concepts/grow-coaching-framework.md", "../concepts/meditation-practice-selection.md"]
 ---
 
 # Four Pillars of Flourishing
@@ -79,6 +79,10 @@ For a Senior Director of PM at Microsoft:
 5. **Link to [Bloom's 2 Sigma](../concepts/blooms-2-sigma.md)**: The Louisville study is the non-academic version of Bloom's insight. Bloom showed one-on-one instruction produces a 2 sigma improvement in students. The Louisville study shows teacher Awareness practice — which Davidson describes as the core skill enabling one-on-one presence — significantly improves student outcomes at scale. The mechanism connecting both results: when a teacher is fully present (high Awareness), the interaction quality approaches the one-on-one tutoring ideal that Bloom measured.
 
 ---
+
+## Related Practice Guide
+
+For a goal-based guide to choosing a meditation, shifting attention between internal and external cues, and keeping the Huberman and Davidson episode protocols distinct, see [Meditation Practice Selection](meditation-practice-selection.md).
 
 ## Sources
 

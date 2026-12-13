@@ -2,7 +2,7 @@
 
 _Content catalog. Updated on each ingest. Read this first when querying._
 
-Last updated: 2026-12-04 (Jocko Willink — detachment under pressure)
+Last updated: 2026-12-12 (Huberman Lab Essentials — meditation practice selection)
 
 ## Personal Notes
 
@@ -42,6 +42,7 @@ Last updated: 2026-12-04 (Jocko Willink — detachment under pressure)
 | [A Guide to Difficult Conversations](podcasts/lenny-rachel-lockett-difficult-conversations.md) | Rachel Lockett | Lenny's Podcast | 2025-11-23 | `leadership` `coaching` `management` `frameworks` |
 | [Slack Founder: Mental Models for Building Products People Love](podcasts/lenny-stewart-butterfield-slack.md) | Stewart Butterfield | Lenny's Podcast | 2025-11-20 | `product-strategy` `frameworks` `leadership` `design` |
 | [How Google Built AI Mode in Under a Year](podcasts/lenny-google-ai-mode-robby-stein.md) | Robby Stein | Lenny's Podcast | 2025-10-10 | `ai` `product-strategy` `google` `product-development` |
+| [Essentials: How Meditation Works & Science-Based Effective Meditations](podcasts/huberman-essentials-meditation-practice-selection.md) | Andrew Huberman (solo) | Huberman Lab Essentials | 2026-12-10 | `meditation` `attention` `focus` `sleep` `neuroscience` |
 | [How to Rewire Your Brain with Meditation](podcasts/huberman-richie-davidson-meditation-flourishing.md) | Richie Davidson | Huberman Lab | 2025 | `leadership` `performance` `neuroscience` `frameworks` `org-design` |
 | [Why Cultivating Agency Matters More Than Cultivating Skills in the AI Era](podcasts/lenny-max-schoening-agency-over-skills.md) | Max Schoening | Lenny's Podcast | 2026-05-03 | `ai` `product-strategy` `leadership` `career` `org-design` `frameworks` `microsoft-relevant` |
 | [The AI Paradox: More Automation, More Humans, More Work](podcasts/lenny-dan-shipper-ai-paradox.md) | Dan Shipper | Lenny's Podcast | 2026-05-24 | `ai` `product-strategy` `saas` `org-design` `agentic-ai` `frameworks` `microsoft-relevant` |
@@ -187,6 +188,7 @@ Last updated: 2026-12-04 (Jocko Willink — detachment under pressure)
 | [Nonviolent Communication (NVC)](concepts/nonviolent-communication.md) | Four-step conflict framework: Observations → Feelings → Needs → Request; goal is mutual understanding, not convincing | `leadership` `coaching` `management` `frameworks` |
 | [Utility Curves](concepts/utility-curves.md) | Features exist on an S-curve; invest below threshold = no value; divine discontent means the bar keeps rising | `product-strategy` `design` `frameworks` |
 | [Hyper-Realistic Work-Like Activities](concepts/hyper-realistic-work-like-activities.md) | Work that looks exactly like work but produces no value; org dysfunction from headcount outpacing known-valuable-work supply | `leadership` `org-design` `management` `frameworks` |
+| [Meditation Practice Selection](concepts/meditation-practice-selection.md) | Match the practice to the goal and train flexible attention between internal sensations and the outside world | `meditation` `attention` `focus` `emotional-regulation` `sleep` `neuroscience` |
 | [Four Pillars of Flourishing](concepts/four-pillars-of-flourishing.md) | Davidson's research-backed framework: Awareness, Connection, Insight, Purpose — all trainable, all neuroplastic; leader practice cascades to team outcomes | `leadership` `performance` `neuroscience` `frameworks` `org-design` |
 | [Harness as Moat](concepts/harness-as-moat.md) | As models commoditize, the workspace harness (surface, context, sessions, permissions, integrations) becomes the durable layer — external counterpart to Model Eats the Harness | `ai` `product-strategy` `frameworks` `microsoft-relevant` `agentic-ai` |
 | [Cultivating Agency](concepts/cultivating-agency.md) | Agency (the disposition to make and reshape) replaces skill as the durable AI-era asset; cultivated by making, not by gaming the org | `leadership` `career` `ai` `org-design` `frameworks` `microsoft-relevant` |
@@ -230,7 +232,7 @@ Last updated: 2026-12-04 (Jocko Willink — detachment under pressure)
 
 **Business Strategy & Capital Allocation**: [John D. Rockefeller — Controlled Intensity](podcasts/knowledge-project-rockefeller-controlled-intensity-success.md) · [Controlled Intensity](concepts/controlled-intensity.md) · [John D. Rockefeller](entities/john-d-rockefeller.md) · [Standard Oil](entities/standard-oil.md) · [Founder Advantage Stack](concepts/founder-advantage-stack.md) · [Big Bets Growth Strategy](concepts/big-bets-growth-strategy.md)
 
-**Executive Performance & Nervous-System Regulation**: [Huberman — Practical Brain-Chemistry Toolkit](podcasts/huberman-control-brain-chemistry-practical-toolkit.md) · [Neurochemical State Orchestration](concepts/neurochemical-state-orchestration.md) · [Andy Stumpf — Micro-Discipline](podcasts/huberman-andy-stumpf-micro-discipline-high-performance.md) · [Influence vs. Concern](concepts/influence-vs-concern.md) · [Micro-Discipline](concepts/micro-discipline.md) · [Richie Davidson on Meditation](podcasts/huberman-richie-davidson-meditation-flourishing.md) · [Four Pillars of Flourishing](concepts/four-pillars-of-flourishing.md) · [LaBosco — 9 Ways to Drop Cortisol](essays/labosco-cortisol-sleep-9-fixes.md) · [Ant vs. Break-in](concepts/ant-vs-break-in.md) · [Matthew LaBosco](entities/matthew-labosco.md) · [Richie Davidson](entities/richie-davidson.md)
+**Executive Performance & Nervous-System Regulation**: [Huberman — Practical Brain-Chemistry Toolkit](podcasts/huberman-control-brain-chemistry-practical-toolkit.md) · [Neurochemical State Orchestration](concepts/neurochemical-state-orchestration.md) · [Andy Stumpf — Micro-Discipline](podcasts/huberman-andy-stumpf-micro-discipline-high-performance.md) · [Influence vs. Concern](concepts/influence-vs-concern.md) · [Micro-Discipline](concepts/micro-discipline.md) · [Richie Davidson on Meditation](podcasts/huberman-richie-davidson-meditation-flourishing.md) · [Meditation Practice Selection](concepts/meditation-practice-selection.md) · [Four Pillars of Flourishing](concepts/four-pillars-of-flourishing.md) · [LaBosco — 9 Ways to Drop Cortisol](essays/labosco-cortisol-sleep-9-fixes.md) · [Ant vs. Break-in](concepts/ant-vs-break-in.md) · [Matthew LaBosco](entities/matthew-labosco.md) · [Richie Davidson](entities/richie-davidson.md)
 
 **Growth Frameworks**: [Big Bets Strategy](concepts/big-bets-growth-strategy.md) · [Anthropic Growth Podcast](podcasts/lenny-anthropic-growth-amol-avasare.md)
 
