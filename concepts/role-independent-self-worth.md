@@ -36,3 +36,4 @@ Discussed by Tobi Lütke in [The Knowledge Project: “Calm Progress”](../podc
 - [Calm Progress Under Volatility](calm-progress-under-volatility.md)
 - [Cultivating Agency](cultivating-agency.md)
 - [Don't Be Fungible](dont-be-fungible.md)
+- [Early-Career Advice from BuccoCapital Bloke](../essays/buccocapital-early-career-advice.md) — separate your identity from your output so critique can improve the work.

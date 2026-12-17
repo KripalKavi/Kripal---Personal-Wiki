@@ -105,3 +105,5 @@ _Types: INGEST | QUERY | LINT_
 
 
 [2026-12-12] INGEST Huberman Lab Essentials — “How Meditation Works & Science-Based Effective Meditations” (Spotify ID `0A8F1C28YKNRxxKdc0Ro9u`; exact PodText transcript match, 35:17; official Huberman page verified, whose title is “The Science of Meditation & Effective Meditation Practices”). Captured goal-based practice choice, interoceptive/exteroceptive attention bias, refocusing as practice, breathing tendencies, sleep/NSDR distinction, and Space-Time Bridging with an early-research caveat. Created: podcasts/huberman-essentials-meditation-practice-selection.md, concepts/meditation-practice-selection.md. Updated: entities/andrew-huberman.md, concepts/four-pillars-of-flourishing.md, index.md, log.md. PodText result is dynamic and has no stable transcript-specific URL.
+
+[2026-12-16] INGEST Early-career advice by BuccoCapital Bloke, from the emailed screenshot. Created: essays/buccocapital-early-career-advice.md, attachments/buccocapital-early-career-advice.png. Updated: index.md, concepts/role-independent-self-worth.md, log.md.
