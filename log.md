@@ -107,3 +107,9 @@ _Types: INGEST | QUERY | LINT_
 [2026-12-12] INGEST Huberman Lab Essentials — “How Meditation Works & Science-Based Effective Meditations” (Spotify ID `0A8F1C28YKNRxxKdc0Ro9u`; exact PodText transcript match, 35:17; official Huberman page verified, whose title is “The Science of Meditation & Effective Meditation Practices”). Captured goal-based practice choice, interoceptive/exteroceptive attention bias, refocusing as practice, breathing tendencies, sleep/NSDR distinction, and Space-Time Bridging with an early-research caveat. Created: podcasts/huberman-essentials-meditation-practice-selection.md, concepts/meditation-practice-selection.md. Updated: entities/andrew-huberman.md, concepts/four-pillars-of-flourishing.md, index.md, log.md. PodText result is dynamic and has no stable transcript-specific URL.
 
 [2026-12-16] INGEST Early-career advice by BuccoCapital Bloke, from the emailed screenshot. Created: essays/buccocapital-early-career-advice.md, attachments/buccocapital-early-career-advice.png. Updated: index.md, concepts/role-independent-self-worth.md, log.md.
+
+[2026-12-18] INGEST Toni Morrison — “The Work You Do, the Person You Are.” Transcribed the supplied screenshot and noted the wording difference in line 3 against the published essay. Created: essays/toni-morrison-the-work-you-do.md. Updated: index.md, log.md.
+
+[2026-12-18] Linked Toni Morrison’s quote from the Tara Seshan profile and added the screenshot transcription there with Morrison credited as author. Updated: entities/tara-seshan.md.
+
+[2026-12-18] INGEST The Knowledge Project — “How to Persuade Like David Ogilvy.” Verified exact Spotify episode against Farnam Street; reviewed the dynamically loaded PodText transcript and captured seven lessons, examples and exercises. Created: podcasts/knowledge-project-david-ogilvy-persuasion.md. Updated: index.md, entities/shane-parrish.md, log.md.

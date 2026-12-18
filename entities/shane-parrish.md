@@ -19,6 +19,7 @@ Parrish's interviews pressure-test how experienced operators make decisions, all
 
 ## Appearances
 
+- [How to Persuade Like David Ogilvy](../podcasts/knowledge-project-david-ogilvy-persuasion.md) — Solo Outliers episode, 2026-12-01; seven persuasion lessons with advertising examples and practical exercises.
 - Host of [Winston Weinberg: Speed, Stress, and Better Decisions](../podcasts/knowledge-project-winston-weinberg-speed-stress-decisions.md)
 
 ## Relevance

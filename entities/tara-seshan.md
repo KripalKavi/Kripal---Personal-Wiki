@@ -4,7 +4,7 @@ type: entity-person
 date_added: 2026-09-05
 tags: [ai, product-strategy, leadership, openai, agentic-ai]
 sources: ["https://www.lennysnewsletter.com/p/ais-third-era-the-rise-of-persistent", "https://podscripts.co/podcasts/lennys-podcast-product-career-growth/ais-third-era-the-rise-of-persistent-ai-coworkers-tara-seshan-openais-product-lead"]
-related: ["../podcasts/lenny-tara-seshan-persistent-ai-coworkers.md", "../concepts/persistent-ai-coworkers.md", "../concepts/steering-vs-rowing.md", "../concepts/writing-as-thinking.md", "../concepts/near-term-model-horizon.md"]
+related: ["../podcasts/lenny-tara-seshan-persistent-ai-coworkers.md", "../concepts/persistent-ai-coworkers.md", "../concepts/steering-vs-rowing.md", "../concepts/writing-as-thinking.md", "../concepts/near-term-model-horizon.md", "../essays/toni-morrison-the-work-you-do.md"]
 ---
 
 # Tara Seshan
@@ -21,6 +21,15 @@ Head of product for Codex and ChatGPT Work at OpenAI. Before OpenAI, she spent m
 - **Empirical PMing**: The right response to fast-moving model capability is smaller hypotheses, faster tests, and less theory theater.
 - **Ambition amplification**: Better model capability increases the importance of leadership ambition and taste.
 - **Multiplayer agent workflows**: Tara's view is not just "me plus my agent"; it is humans and agents collaborating together across workstreams.
+
+## Inspirational Quote
+
+From Toni Morrison’s [The Work You Do, the Person You Are](../essays/toni-morrison-the-work-you-do.md), transcribed from the screenshot:
+
+1. Whatever the work is, do it well—not for the boss but for yourself.
+2. You make the job; it doesn’t make you.
+3. Your real life is with your family.
+4. You are not the work you do; you are the person you are.
 
 ## Appearances
 

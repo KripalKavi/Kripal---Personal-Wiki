@@ -2,7 +2,7 @@
 
 _Content catalog. Updated on each ingest. Read this first when querying._
 
-Last updated: 2026-12-16 (BuccoCapital Bloke — early-career advice)
+Last updated: 2026-12-18 (Shane Parrish — Ogilvy’s seven persuasion lessons)
 
 ## Personal Notes
 
@@ -14,6 +14,7 @@ Last updated: 2026-12-16 (BuccoCapital Bloke — early-career advice)
 
 ## Inspirational Advice
 
+- [The Work You Do, the Person You Are](essays/toni-morrison-the-work-you-do.md) — Toni Morrison on taking pride in your work without letting it define your worth.
 - [Early-Career Advice from BuccoCapital Bloke](essays/buccocapital-early-career-advice.md) — Choose for learning, seek candid feedback, and create more opportunities for luck. Includes the original screenshot.
 
 ---
@@ -22,6 +23,7 @@ Last updated: 2026-12-16 (BuccoCapital Bloke — early-career advice)
 
 | Page | Guest | Show | Date | Tags |
 |------|-------|------|------|------|
+| [How to Persuade Like David Ogilvy](podcasts/knowledge-project-david-ogilvy-persuasion.md) | Shane Parrish (host) | The Knowledge Project — Outliers | 2026-12-01 | `persuasion` `writing` `positioning` |
 | [Jocko Willink: Detachment Under Pressure](podcasts/huberman-jocko-willink-detachment-under-pressure.md) | Jocko Willink | Huberman Lab | 2022-12-26 | `leadership` `decision-making` `conflict` `resilience` `performance` `frameworks` `microsoft-relevant` |
 | [Tobi Lütke: Calm Progress](podcasts/knowledge-project-tobi-lutke-calm-progress.md) | Tobi Lütke | The Knowledge Project | 2022-11-15 | `leadership` `decision-making` `resilience` `career` `product-strategy` `org-design` `microsoft-relevant` |
 | [First Principles: What It Takes to Be a Great Product Manager in the AI Era](podcasts/lenny-sherif-mansour-pm-ai-era.md) | Sherif Mansour | Lenny's Podcast | 2026-11-22 | `ai` `product-strategy` `product-management` `leadership` `org-design` `frameworks` `microsoft-relevant` |
@@ -81,6 +83,7 @@ Last updated: 2026-12-16 (BuccoCapital Bloke — early-career advice)
 
 | Page | Author | Year | Tags |
 |------|--------|------|------|
+| [The Work You Do, the Person You Are](essays/toni-morrison-the-work-you-do.md) | Toni Morrison | 2017 | `career` `identity` `self-worth` |
 | [Paul Graham Essays Collection](essays/paul-graham-essays.md) | Paul Graham | 2002–2020 | `startups` `design` `curiosity` `career` |
 | [OpenClaw: Building a Personal AI Agent System](essays/lenny-claire-vo-openclaw-personal-ai-agent.md) | Claire Vo | 2026 | `ai` `agentic-ai` `product-strategy` `microsoft-relevant` |
 | [9 Ways to Drop Cortisol for Deep Sleep](essays/labosco-cortisol-sleep-9-fixes.md) | Matthew LaBosco | 2026 | `leadership` `performance` `neuroscience` `frameworks` `microsoft-relevant` |
